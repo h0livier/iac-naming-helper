@@ -22,3 +22,9 @@ variable "environment" {
     error_message = "Environment must be one of: d, s, t, p"
   }
 }
+
+variable "use-separator" {
+  description = "Whether to use a separator in the naming convention"
+  type        = bool
+  default     = true
+}
